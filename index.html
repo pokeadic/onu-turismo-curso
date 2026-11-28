@@ -1,18 +1,173 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es-MX">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula turismo BC</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aprendizaje práctico para fortalecer negocios turísticos de Baja California.">
+    <title>Aula Turismo BC — Aprende, mejora y comparte</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
 </head>
-<!-- cuerpo -->
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <header>
-    <h1>Haz crecer tu negocio turístico</h1>
-    <p>Aprende a diseñar y mejorar tu experiencia turística</p>
+    <header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Aula Turismo BC, inicio">
+        <span class="brand-mark" aria-hidden="true">BC</span>
+        <span class="brand-name">Aula <strong>Turismo BC</strong></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Abrir menú</span><span aria-hidden="true">☰</span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#aprendizaje">Aprendizaje</a>
+        <a href="#ruta">Cómo funciona</a>
+        <a class="nav-cta" href="#aprendizaje">Explorar módulos <span aria-hidden="true">↗</span></a>
+        </nav>
+    </div>
     </header>
-    <main>
-    </main>
+
+    <main id="contenido">
+    <section class="hero" id="inicio">
+        <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Para quienes hacen crecer el turismo local</p>
+        <h1>Haz crecer tu negocio turístico <em>con raíces en Baja California.</em></h1>
+        <p class="hero-intro">Aprende a diseñar mejores experiencias, atender con calidad y compartir lo que hace especial a tu negocio y a tu comunidad.</p>
+        <div class="hero-actions">
+            <a class="button button-primary" href="#aprendizaje">Explorar los módulos <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#ruta">Conoce la ruta <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span aria-hidden="true">✳</span> Ideas prácticas para poner en marcha, paso a paso.</div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustración abstracta de costa y paisaje de Baja California" role="img">
+        <div class="sun"></div>
+        <div class="land land-back"></div>
+        <div class="land land-front"></div>
+        <div class="art-label"><span class="art-label-kicker">Tu experiencia</span><strong>también construye<br>el destino.</strong></div>
+        <div class="art-stamp">APRENDER<br><span>·</span> COMPARTIR<br><span>·</span> CRECER</div>
+        </div>
+    </section>
+
+    <section class="value-strip" aria-label="Características de los módulos">
+        <div><span class="value-number">07</span><span>módulos para explorar</span></div>
+        <div><span class="value-icon" aria-hidden="true">◎</span><span>Enfoque en negocios locales</span></div>
+        <div><span class="value-icon" aria-hidden="true">↗</span><span>Aprendizaje para aplicar</span></div>
+    </section>
+
+    <section class="learning-section section-wrap" id="aprendizaje">
+        <div class="section-heading">
+        <div>
+            <p class="eyebrow">Aprendizaje</p>
+            <h2>Herramientas para cada etapa<br>de tu negocio</h2>
+        </div>
+        <p class="section-intro">Explora los temas que forman la base de esta primera versión. Elige por interés o busca algo que quieras mejorar.</p>
+        </div>
+
+        <div class="catalog-controls">
+        <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">Buscar módulos</span>
+            <input id="search" type="search" placeholder="¿Qué te gustaría aprender?" autocomplete="off">
+            <kbd>/</kbd>
+        </label>
+        <div class="filter-group" role="group" aria-label="Filtrar módulos por tema">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+            <button class="filter-button" type="button" data-filter="experience" aria-pressed="false">Experiencia</button>
+            <button class="filter-button" type="button" data-filter="business" aria-pressed="false">Negocio</button>
+            <button class="filter-button" type="button" data-filter="impact" aria-pressed="false">Impacto local</button>
+        </div>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite">7 módulos</p>
+
+        <div class="course-grid" id="course-grid">
+        <article class="course-card" data-category="business" data-search="producto turístico marketing marca experiencia buyer persona SEO redes sociales comercio electrónico">
+            <div class="card-top"><span class="module-number">MÓDULO 01</span><span class="card-symbol symbol-sand" aria-hidden="true">✳</span></div>
+            <p class="card-category">Producto y promoción</p>
+            <h3>Diseña experiencias que la gente quiera descubrir</h3>
+            <p class="card-description">Convierte los recursos y servicios de tu negocio en una experiencia clara, atractiva y bien comunicada.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Diseño de productos turísticos</li><li>Identificación del cliente ideal</li><li>Marca, contenido y promoción digital</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="business" data-search="mejora regulatoria normas trámites permisos turismo derechos turista registro negocio legalidad">
+            <div class="card-top"><span class="module-number">MÓDULO 02</span><span class="card-symbol symbol-blue" aria-hidden="true">⌘</span></div>
+            <p class="card-category">Operación responsable</p>
+            <h3>Conoce el entorno para operar con confianza</h3>
+            <p class="card-description">Ubica los temas regulatorios, las obligaciones de los negocios turísticos y los derechos de quienes viajan.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Marco federal, estatal y municipal</li><li>Prestadores de servicios turísticos</li><li>Normas, obligaciones y derechos de las personas consumidoras</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="experience" data-search="calidad servicio atención cliente quejas comunicación satisfacción escucha activa">
+            <div class="card-top"><span class="module-number">MÓDULO 03</span><span class="card-symbol symbol-coral" aria-hidden="true">♡</span></div>
+            <p class="card-category">Servicio y atención</p>
+            <h3>Crea un servicio que invita a volver</h3>
+            <p class="card-description">Mejora cada momento de la atención: desde la bienvenida hasta el seguimiento después de la experiencia.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Calidad esperada y percibida</li><li>Escucha activa y comunicación</li><li>Atención de dudas y quejas</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="business" data-search="tecnología aplicaciones digitales datos inteligencia artificial seguridad turismo digital">
+            <div class="card-top"><span class="module-number">MÓDULO 04</span><span class="card-symbol symbol-blue" aria-hidden="true">⌁</span></div>
+            <p class="card-category">Herramientas digitales</p>
+            <h3>Usa la tecnología para trabajar mejor</h3>
+            <p class="card-description">Explora herramientas digitales y datos que pueden ayudarte a entender y atender a tus clientes.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Aplicaciones y experiencia del viajero</li><li>Datos, indicadores y tableros</li><li>Inteligencia artificial, privacidad y seguridad</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="impact" data-search="sostenibilidad ambiente comunidad cultura ecoturismo residuos patrimonio turismo responsable">
+            <div class="card-top"><span class="module-number">MÓDULO 05</span><span class="card-symbol symbol-green" aria-hidden="true">❋</span></div>
+            <p class="card-category">Sostenibilidad</p>
+            <h3>Cuida el lugar que hace posible tu negocio</h3>
+            <p class="card-description">Relaciona el crecimiento del turismo con el bienestar de las comunidades y el cuidado del entorno.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Impactos ambientales y acciones de cuidado</li><li>Patrimonio cultural y natural</li><li>Turismo responsable y consumo local</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="business" data-search="competitividad destino FODA fortalezas debilidades oportunidades amenazas marketing marca reputación benchmarking">
+            <div class="card-top"><span class="module-number">MÓDULO 06</span><span class="card-symbol symbol-sand" aria-hidden="true">↗</span></div>
+            <p class="card-category">Estrategia y crecimiento</p>
+            <h3>Encuentra lo que hace diferente a tu oferta</h3>
+            <p class="card-description">Identifica tus fortalezas, observa el entorno y comunica una propuesta propia y reconocible.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Análisis FODA y comparación de buenas prácticas</li><li>Propuesta de valor y posicionamiento</li><li>Reputación y marca turística</li></ul></details>
+        </article>
+
+        <article class="course-card" data-category="impact" data-search="inclusión género economía accesibilidad diversidad comunidad pymes mujeres LGBTQ equidad">
+            <div class="card-top"><span class="module-number">MÓDULO 07</span><span class="card-symbol symbol-coral" aria-hidden="true">✿</span></div>
+            <p class="card-category">Inclusión y comunidad</p>
+            <h3>Abre espacio para más personas</h3>
+            <p class="card-description">Piensa cómo hacer tus experiencias más accesibles, equitativas y conectadas con la economía local.</p>
+            <details class="course-details"><summary>Ver temas</summary><ul><li>Igualdad de oportunidades y diversidad</li><li>Accesibilidad y atención incluyente</li><li>Participación de pequeñas empresas y comunidades</li></ul></details>
+        </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">⌕</span><h3>No encontramos ese tema</h3><p>Prueba otra palabra o cambia el filtro.</p>
+        </div>
+    </section>
+
+    <section class="path-section" id="ruta">
+            <div class="section-wrap path-inner">
+        <div class="path-copy">
+            <p class="eyebrow eyebrow-light">Una ruta a tu ritmo</p>
+            <h2>Aprender también es<br>hacer comunidad.</h2>
+            <p>Empieza por el reto que tienes hoy. Cada tema puede ayudarte a mejorar una parte de tu negocio y a fortalecer el turismo de Baja California.</p>
+            <a class="button button-light" href="#aprendizaje">Encuentra tu primer tema <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="path-steps" aria-label="Tres momentos de aprendizaje">
+            <div class="path-step"><span>01</span><div><strong>Elige un reto</strong><p>¿Qué te gustaría mejorar?</p></div></div>
+            <div class="path-step"><span>02</span><div><strong>Aprende algo útil</strong><p>Explora ideas y ejemplos prácticos.</p></div></div>
+            <div class="path-step"><span>03</span><div><strong>Pruébalo en tu negocio</strong><p>Adapta el aprendizaje a tu realidad.</p></div></div>
+        </div>
+            </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <span class="closing-mark" aria-hidden="true">BC</span>
+      <div><p class="eyebrow">Hecho para aprender desde lo local</p><h2>Tu conocimiento también<br>es parte del destino.</h2></div>
+      <a class="round-link" href="#inicio" aria-label="Volver al inicio">↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><span>Aula Turismo BC <span class="footer-dot">·</span> Proyecto en desarrollo</span><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
 </body>
 </html>
